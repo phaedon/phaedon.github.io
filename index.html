@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fædon (Phaedon Sinis)</title>
+<title>Fædon Jóhannes (Phaedon Sinis)</title>
 <meta name="description" content="Projects by Fædon: Modal Music Treasury and smile-explorer.">
+<link rel="preload" href="/fonts/old-standard-tt-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* Old Standard TT by Alexey Kryukov, SIL Open Font License: /fonts/OFL.txt */
+@font-face {
+  font-family: "Old Standard TT";
+  src: url("/fonts/old-standard-tt-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 /* Colours and fonts shared with https://github.com/phaedon/smile-explorer */
 :root {
   color-scheme: light;
@@ -18,6 +27,7 @@
   --accent: #2a78d6;
   --font-prose: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
   --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-title: "Old Standard TT", var(--font-prose);
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -33,7 +43,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0 auto; max-width: 792px; padding: 48px 16px 64px; background: var(--surface); color: var(--text-primary); font: 18px/1.6 var(--font-prose); -webkit-font-smoothing: antialiased; }
-h1 { margin: 0 0 12px; font: 700 clamp(30px, 6vw, 42px)/1.2 var(--font-ui); letter-spacing: -.01em; }
+h1 { margin: 0 0 12px; font: 400 clamp(44px, 9vw, 64px)/1.15 var(--font-title); }
 p { margin: 0; color: var(--text-secondary); }
 a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
@@ -47,7 +57,7 @@ footer { margin-top: 48px; }
 </head>
 <body>
 <main>
-<h1>Fædon</h1>
+<h1>Fædon Jóhannes</h1>
 <p>Or Phaedon Sinis. The Icelandic spelling is <a href="https://www.stjornarradid.is/gogn/urskurdir-og-alit-/stakur-urskurdur/2023-03-09-Mal-nr.-28-2023-Urskurdur-9.-mars-2023" hreflang="is">government-approved</a>: in case no. 28/2023, the Naming Committee found that it takes a proper Icelandic genitive (<i lang="is">Fædons</i>).</p>
 <ul>
   <li>
